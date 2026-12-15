@@ -5,6 +5,7 @@ Reference code and tests for the interactive Field Notes series:
 - [Part I — The Smallest Neural Network](https://www.sritanuchakraborty.xyz/notes/the-smallest-neural-network)
 - [Part II — Where the Bend Comes From](https://www.sritanuchakraborty.xyz/notes/where-the-bend-comes-from)
 - [Part III — What Should a Neuron Measure?](https://www.sritanuchakraborty.xyz/notes/what-should-a-neuron-measure)
+- [Part IV — A Thousand Neurons at Once](https://www.sritanuchakraborty.xyz/notes/a-thousand-neurons-at-once)
 
 Each part folder contains:
 
