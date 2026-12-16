@@ -257,7 +257,9 @@ def test_numpy_shapes_and_windows(reference):
 
 
 def test_pytorch_linear_layout(reference):
-    torch = pytest.importorskip("torch")
+    torch = pytest.importorskip(
+        "torch", reason="torch is optional; install requirements-torch.txt to run this test"
+    )
     from torch import nn
 
     cards = torch.tensor([[2.0, 1.0], [-1.0, 2.0], [0.0, 3.0]])
